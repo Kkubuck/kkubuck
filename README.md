@@ -116,6 +116,8 @@
 
 | Result | Competition | Award |
 |:--|:--|:--|
+| **1st**&nbsp;/&nbsp;9 | [Personal Item Detection Challenge 2026][pvi-pid]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Human–object association learning from unlabeled daily-life videos · Codabench</sub> | |
+| **1st**&nbsp;/&nbsp;4 | [Instance 3D Capture Challenge 2026][pvi-i3d]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Colored 3D surface reconstruction from smartphone videos · Codabench</sub> | |
 | **1st**&nbsp;/&nbsp;288 | [IEEE BigData Cup 2026 — AI Emulation Challenge][bigdata-cup]<br><sub>Global-scale land ecosystem forecasting · Kaggle · Team 한 밭 대 학 교</sub> | |
 | **40th**&nbsp;/&nbsp;468<br><sub>top 8.5%</sub> | [AI Technology Competition for Port Problem Solving 2026][port]<br><sub>Vessel entity matching from port entry and departure records · DACON</sub> | |
 | **209th**&nbsp;/&nbsp;6,299<br><sub>top 3.3%</sub> | [RSNA Knee Abnormality Detection 2026][rsna-knee]<br><sub>Multimodal knee MRI abnormality detection · Kaggle</sub> | [**Silver Medal**][rsna-knee] |
@@ -178,6 +180,9 @@
 
 <!-- Competitions and awards -->
 [competitions]: https://github.com/Kkubuck/AI-Competitions
+[pvi]: https://personalized-visual-intelligence.github.io/
+[pvi-pid]: https://www.codabench.org/competitions/18336/#/results-tab
+[pvi-i3d]: https://www.codabench.org/competitions/18335/#/results-tab
 [bigdata-cup]: https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge/leaderboard?tab=private
 [port]: https://dacon.io/competitions/official/236771/leaderboard
 [rsna-knee]: https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard
