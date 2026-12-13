@@ -165,7 +165,7 @@
 [idssam-code]: https://github.com/Kkubuck/IDS-SAM
 [sarrnet]: https://ieeexplore.ieee.org/document/11804714
 [sarrnet-code]: https://github.com/Kkubuck/SARR-Net
-[accv-paper]: https://openaccess.thecvf.com/content/ACCV2026/papers/Lee_Uncertainty-Guided_Structural_Routing_and_Consensus-Aware_Re-Ranking_for_Open-Vocabulary_Camouflaged_Object_ACCV_2026_paper.pdf
+[accv-paper]: https://openaccess.thecvf.com/content/ACCV2026/html/Lee_Uncertainty-Guided_Structural_Routing_and_Consensus-Aware_Re-Ranking_for_Open-Vocabulary_Camouflaged_Object_ACCV_2026_paper.html
 [kjrs]: https://doi.org/10.7780/kjrs.2024.40.5.1.7
 [ikeee-croppaste]: https://doi.org/10.7471/ikeee.2025.29.2.138
 [ikeee-ship]: https://doi.org/10.7471/ikeee.2025.29.4.682
