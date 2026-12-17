@@ -117,8 +117,8 @@
 | Result | Competition | Award |
 |:--|:--|:--|
 | **298th**&nbsp;/&nbsp;7,275<br><sub>top 4.1%</sub> | [Enveda CASMI 2026 - Molecule ID From Mass Spectra][enveda-casmi]<br><sub>Small-molecule structure prediction from LC-MS/MS spectra · Kaggle</sub> | [**Silver Medal**][enveda-casmi] |
-| **1st**&nbsp;/&nbsp;9 | [Personal Item Detection Challenge 2026][pvi-pid]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Human–object association learning from unlabeled daily-life videos · Codabench</sub> | |
-| **1st**&nbsp;/&nbsp;4 | [Instance 3D Capture Challenge 2026][pvi-i3d]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Colored 3D surface reconstruction from smartphone videos · Codabench</sub> | |
+| **1st**&nbsp;/&nbsp;9 | [Personal Item Detection Challenge 2026][pvi-pid]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Human–object association learning from unlabeled daily-life videos · Codabench</sub> | [**First Place Certificate**][pvi-pid-cert] |
+| **1st**&nbsp;/&nbsp;4 | [Instance 3D Capture Challenge 2026][pvi-i3d]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Colored 3D surface reconstruction from smartphone videos · Codabench</sub> | [**First Place Certificate**][pvi-i3d-cert] |
 | **40th**&nbsp;/&nbsp;468<br><sub>top 8.5%</sub> | [AI Technology Competition for Port Problem Solving 2026][port]<br><sub>Vessel entity matching from port entry and departure records · DACON</sub> | |
 | **209th**&nbsp;/&nbsp;6,299<br><sub>top 3.3%</sub> | [RSNA Knee Abnormality Detection 2026][rsna-knee]<br><sub>Multimodal knee MRI abnormality detection · Kaggle</sub> | [**Silver Medal**][rsna-knee] |
 | **9th**&nbsp;/&nbsp;231<br><sub>top 3.9%</sub> | [Synthetic Microstructure-Based Material Property Prediction AI Competition 2026][microstructure]<br><sub>Material hardness prediction from 2D synthetic microstructure images · DAKER</sub> | |
@@ -185,6 +185,8 @@
 [pvi]: https://personalized-visual-intelligence.github.io/
 [pvi-pid]: https://www.codabench.org/competitions/18336/#/results-tab
 [pvi-i3d]: https://www.codabench.org/competitions/18335/#/results-tab
+[pvi-pid-cert]: https://github.com/Kkubuck/AI-Competitions/tree/main/Codabench/2026-accv-pvi-personal-item-detection
+[pvi-i3d-cert]: https://github.com/Kkubuck/AI-Competitions/tree/main/Codabench/2026-accv-pvi-instance-3d-capture
 [port]: https://dacon.io/competitions/official/236771/leaderboard
 [rsna-knee]: https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard
 [microstructure]: https://daker.ai/public/hackathons/synthetic-microstructure-property-prediction-ai?section=leaderboard
