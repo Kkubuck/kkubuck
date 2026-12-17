@@ -112,10 +112,11 @@
 
 ## Competitions and awards
 
-<sub>Code and result summaries: [Kkubuck/AI-Competitions][competitions]</sub>
+<sub>**[Kaggle Competitions Expert][kaggle]** · Code and result summaries: [Kkubuck/AI-Competitions][competitions]</sub>
 
 | Result | Competition | Award |
 |:--|:--|:--|
+| **298th**&nbsp;/&nbsp;7,275<br><sub>top 4.1%</sub> | [Enveda CASMI 2026 - Molecule ID From Mass Spectra][enveda-casmi]<br><sub>Small-molecule structure prediction from LC-MS/MS spectra · Kaggle</sub> | [**Silver Medal**][enveda-casmi] |
 | **1st**&nbsp;/&nbsp;9 | [Personal Item Detection Challenge 2026][pvi-pid]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Human–object association learning from unlabeled daily-life videos · Codabench</sub> | |
 | **1st**&nbsp;/&nbsp;4 | [Instance 3D Capture Challenge 2026][pvi-i3d]<br><sub>[ACCV 2026 Workshop on Personalized Visual Intelligence][pvi] · Colored 3D surface reconstruction from smartphone videos · Codabench</sub> | |
 | **40th**&nbsp;/&nbsp;468<br><sub>top 8.5%</sub> | [AI Technology Competition for Port Problem Solving 2026][port]<br><sub>Vessel entity matching from port entry and departure records · DACON</sub> | |
@@ -179,6 +180,8 @@
 
 <!-- Competitions and awards -->
 [competitions]: https://github.com/Kkubuck/AI-Competitions
+[kaggle]: https://www.kaggle.com/kkubuck
+[enveda-casmi]: https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard
 [pvi]: https://personalized-visual-intelligence.github.io/
 [pvi-pid]: https://www.codabench.org/competitions/18336/#/results-tab
 [pvi-i3d]: https://www.codabench.org/competitions/18335/#/results-tab
