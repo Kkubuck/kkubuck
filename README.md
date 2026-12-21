@@ -4,7 +4,7 @@
 
 **Computer vision researcher** · M.S. student at AIM Lab, Hanbat National University
 
-[Email](mailto:nacl3084@gmail.com) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?hl=ko&user=54qWclUAAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jisanglee/) &nbsp;·&nbsp; [Blog](https://kkubuck.github.io/) &nbsp;·&nbsp; [CV](https://raw.githubusercontent.com/Kkubuck/kkubuck/main/CV_Jisang_Lee.pdf)
+[Email](mailto:nacl3084@gmail.com) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?hl=ko&user=54qWclUAAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jisanglee/) &nbsp;·&nbsp; [CV](https://raw.githubusercontent.com/Kkubuck/kkubuck/main/CV_Jisang_Lee.pdf)
 
 </div>
 
