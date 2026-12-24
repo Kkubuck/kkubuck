@@ -6,7 +6,7 @@
 
 Open-vocabulary segmentation with vision–language models · RGB and multispectral camouflaged object detection
 
-[Email](mailto:nacl3084@gmail.com) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?hl=en&user=54qWclUAAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jisanglee/) &nbsp;·&nbsp; [CV](https://github.com/Kkubuck/kkubuck/blob/main/CV_Jisang_Lee.pdf)
+[Email](mailto:nacl3084@gmail.com) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?hl=en&user=54qWclUAAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jisanglee/) &nbsp;·&nbsp; [CV](https://github.com/Kkubuck/kkubuck/blob/main/CV_Jisang_Lee.pdf) &nbsp;·&nbsp; [Homepage](https://kkubuck.github.io/)
 
 </div>
 
@@ -177,7 +177,6 @@ Open-vocabulary segmentation with vision–language models · RGB and multispect
 
 - **Programming** · Python, C, C++, Java
 - **Libraries** · PyTorch, Hugging Face Transformers, timm, Detectron2, OpenCV, NumPy, Pandas, scikit-learn
-- **Writing** · [technical blog](https://kkubuck.github.io/) with study notes on data structures, machine learning and deep learning
 - **Deep Learning Specialization** · Coursera, 2023 · [Neural Networks and Deep Learning][dl-1] · [Improving Deep Neural Networks][dl-2] · [Structuring Machine Learning Projects][dl-3] · [Convolutional Neural Networks][dl-4] · [Sequence Models][dl-5]
 - **LivDet 2023 Fingerprint Liveness Detection Competition** · Challenge 1 certificate · 2023.01
 
